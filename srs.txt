@@ -7,3 +7,8 @@ PROJECT NAME: Hotel Reservation Management System
 1.3 View Booking Details
 1.4 Check Available Rooms
 
+2. NON-FUNCTIONAL REQUIREMENTS
+2.1 Security
+2.2 Usability
+2.3 Performance
+2.4 Reliability
